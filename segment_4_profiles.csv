@@ -1,0 +1,5 @@
+Micro_Code,Micro_Persona,Macro_Cluster,Customer_Count,Total_Revenue,Recency_Mean,Frequency_Mean,Spending_Mean,Diversity_Mean,Customer_Share_%,Revenue_Share_%
+VIP_Champions,VIP Champions (Ultra-High Value),1,512,5250579.96,11.82,16.52,10255.04,185.59,11.8,59.08
+Loyal_Core,Loyal Core Buyers,1,1238,2301393.89,37.59,4.7,1858.96,85.56,28.54,25.9
+At_Risk_Slipping,At-Risk / Slipping Away,0,1483,1059078.32,100.66,1.93,714.15,36.64,34.19,11.92
+Dormant_Lost,Dormant / Lost Buyers,0,1105,276156.72,180.59,1.26,249.92,10.42,25.47,3.11
